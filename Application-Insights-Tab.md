@@ -1,6 +1,4 @@
-Welcome to the Glimpse.ApplicationInsights wiki!
 
-##Application Insights Tab 
 The Application Insights tab in Glimpse shows telemetry gathered by Application Insights. See events, page views, metrics, exception, requests, traces, and dependencies. 
 
 To start gathering telemetry from your application you can use the [Application Insights API](https://azure.microsoft.com/documentation/articles/app-insights-api-custom-events-metrics/).  
